@@ -1,12 +1,12 @@
 description="Notify when upgraded packages will be automatically updated at shutdown"
 url=https://github.com/NuTyX/cards-upgrade-notifier
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 name=upgrade-nutyx
-version=20250115
-release=3
+version=20261209
+release=1
 
 _notifier="cards-upgrade-notifier"
 
