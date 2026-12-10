@@ -4,13 +4,13 @@ drwxr-xr-x	root/root	usr/bin/
 drwxr-xr-x	root/root	usr/lib/
 drwxr-xr-x	root/root	usr/lib/python3.15/
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/
-drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/PKG-INFO
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/SOURCES.txt
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/dependency_links.txt
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/not-zip-safe
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/requires.txt
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.22-py3.15.egg-info/top_level.txt
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/PKG-INFO
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/SOURCES.txt
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/dependency_links.txt
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/not-zip-safe
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/requires.txt
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris-0.5.23-py3.15.egg-info/top_level.txt
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/__init__.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/__pycache__/
@@ -170,6 +170,10 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycac
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/__init__.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/cache.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/cache.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/cloud_sync.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/cloud_sync.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/cloud_sync_progress.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/cloud_sync_progress.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/delegates.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/delegates.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/download.cpython-315.opt-1.pyc
@@ -189,6 +193,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycac
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/webconnect_dialog.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/__pycache__/webconnect_dialog.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/cache.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/cloud_sync.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/cloud_sync_progress.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/delegates.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/download.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/dialogs/game_import.py
@@ -279,6 +285,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycac
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/sidebar.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/status_icon.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/status_icon.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/stock_icon_image.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/stock_icon_image.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/utils.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/utils.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycache__/window.cpython-315.opt-1.pyc
@@ -298,6 +306,7 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/__pycac
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/searchable_entrybox.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/sidebar.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/status_icon.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/stock_icon_image.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/utils.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/gui/widgets/window.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/installer/
@@ -341,6 +350,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycach
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_hidden_category.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_hidden_ids.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_hidden_ids.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_multi_system_runners_to_use_platform_dict.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_multi_system_runners_to_use_platform_dict.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_proton_to_wine_dir.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_proton_to_wine_dir.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycache__/migrate_sortname.cpython-315.opt-1.pyc
@@ -354,6 +365,7 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/migrations/__pycach
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_ge_proton.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_hidden_category.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_hidden_ids.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_multi_system_runners_to_use_platform_dict.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_proton_to_wine_dir.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_sortname.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/migrations/migrate_steam_appids.py
@@ -503,12 +515,15 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache_
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/default_installers.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/lutris.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/lutris.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/playtron.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/playtron.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/retroarch.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/retroarch.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/tosec.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/__pycache__/tosec.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/default_installers.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/lutris.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/playtron.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/retroarch.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/scanners/tosec.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/search.py
@@ -524,6 +539,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache_
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/base.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/battlenet.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/battlenet.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/dlsite.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/dlsite.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/dolphin.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/dolphin.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/ea_app.cpython-315.opt-1.pyc
@@ -532,8 +549,14 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache_
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/egs.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/flathub.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/flathub.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gamejolt.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gamejolt.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gog.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gog.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gog_cloud.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gog_cloud.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gog_cloud_hooks.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/gog_cloud_hooks.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/humblebundle.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/humblebundle.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache__/itchio.cpython-315.opt-1.pyc
@@ -563,11 +586,15 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/services/__pycache_
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/amazon.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/base.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/battlenet.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/dlsite.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/dolphin.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/ea_app.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/egs.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/flathub.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/gamejolt.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/gog.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/gog_cloud.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/gog_cloud_hooks.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/humblebundle.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/itchio.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/services/lutris.py
@@ -598,8 +625,10 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/datapath.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/display.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/display.cpython-315.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/dolphin.cpython-315.opt-1.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/dolphin.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/download_cache.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/download_cache.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/download_progress.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/download_progress.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/downloader.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/downloader.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/extract.cpython-315.opt-1.pyc
@@ -616,6 +645,10 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gamecontrollerdb.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gog.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gog.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gog_downloader.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gog_downloader.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gogdl.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/gogdl.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/http.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/http.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/i18n.cpython-315.opt-1.pyc
@@ -664,6 +697,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/system.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/test_config.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/test_config.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/textdomain.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/textdomain.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/timer.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/timer.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/__pycache__/tokenization.cpython-315.opt-1.pyc
@@ -692,10 +727,10 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/__init__.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/definitions.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/definitions.cpython-315.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/product_db_pb2.cpython-315.opt-1.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/product_db_pb2.cpython-315.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/product_db.cpython-315.opt-1.pyc
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/__pycache__/product_db.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/definitions.py
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/product_db_pb2.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/battlenet/product_db.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/busy.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/cookies.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/datapath.py
@@ -714,7 +749,6 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/discord/__pyca
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/discord/client.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/discord/rpc.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/display.py
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/__init__.py (EMPTY)
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/__pycache__/
@@ -723,6 +757,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/__pyca
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/__pycache__/cache_reader.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/__pycache__/cache_reader.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/dolphin/cache_reader.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/download_cache.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/download_progress.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/downloader.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/egs/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/egs/__init__.py (EMPTY)
@@ -739,6 +775,8 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/egs/__pycache_
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/game_finder.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/gamecontrollerdb.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/gog.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/gog_downloader.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/gogdl.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/graphics/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/graphics/__init__.py (EMPTY)
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/graphics/__pycache__/
@@ -831,14 +869,12 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/__pycache__/__init__.cpython-315.opt-1.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/__pycache__/__init__.cpython-315.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/__pycache__/vdict.cpython-315.opt-1.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/__pycache__/vdict.cpython-315.pyc
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdf/vdict.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/vdfutils.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/steam/watcher.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/strings.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/system.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/test_config.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/textdomain.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/timer.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/lutris/util/tokenization.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/lutris/util/ubisoft/
@@ -979,12 +1015,16 @@ drwxr-xr-x	root/root	usr/share/lutris/json/
 -rw-rw-r--	root/root	usr/share/lutris/json/supermodel.json
 -rw-rw-r--	root/root	usr/share/lutris/json/tic80.json
 -rw-rw-r--	root/root	usr/share/lutris/json/virtualjaguar.json
+-rw-rw-r--	root/root	usr/share/lutris/json/vita3k.json
 drwxr-xr-x	root/root	usr/share/lutris/media/
 -rw-rw-r--	root/root	usr/share/lutris/media/default_banner.png
 -rw-rw-r--	root/root	usr/share/lutris/media/default_icon.png
 -rw-rw-r--	root/root	usr/share/lutris/media/logo.png
 -rw-rw-r--	root/root	usr/share/lutris/media/logo.svg
 -rw-rw-r--	root/root	usr/share/lutris/media/mask.png
+-rw-rw-r--	root/root	usr/share/lutris/media/playtron-dark.svg
+-rw-rw-r--	root/root	usr/share/lutris/media/playtron-light.svg
+-rw-rw-r--	root/root	usr/share/lutris/media/playtron.svg
 -rw-rw-r--	root/root	usr/share/lutris/media/side-dark.svg
 -rw-rw-r--	root/root	usr/share/lutris/media/side-light.svg
 -rw-rw-r--	root/root	usr/share/lutris/media/splash-dark.svg
