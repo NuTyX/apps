@@ -130,6 +130,7 @@ drwxr-xr-x	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/client_8py.js
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/client_8py_source.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/clipboard.js
+-rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/codefolding.js
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/config_8h_source.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/config_8py_source.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/config__file_8c.html
@@ -290,7 +291,6 @@ drwxr-xr-x	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/irrecord_8h_source.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/irsend_8cpp-example.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/irw_8py-example.html
--rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/jquery.js
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/line__buffer_8cpp.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/line__buffer_8cpp_source.html
 -rw-r--r--	root/root	usr/share/doc/lirc/lirc.org/api-docs/html/line__buffer_8h.html
