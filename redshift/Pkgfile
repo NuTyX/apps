@@ -10,7 +10,7 @@ run=(geoclue2 python-gobject python-xdg)
 
 name=redshift
 version=1.12
-release=11
+release=12
 PKGMK_KEEP_SOURCES="no"
 
 source=(https://github.com/jonls/redshift/archive/refs/tags/v$version.tar.gz)
