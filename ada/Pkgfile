@@ -1,11 +1,11 @@
 description='WHATWG-compliant and fast URL parser written in modern C++'
 url="https://github.com/ada-url/ada"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 name=ada
-version=4.0.0
+version=4.1.1
 tag=v$version
 makedepends=(git cmake)
 

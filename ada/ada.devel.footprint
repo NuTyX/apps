@@ -37,6 +37,8 @@ drwxr-xr-x	root/root	usr/include/ada/
 -rw-r--r--	root/root	usr/include/ada/url_pattern_helpers-inl.h
 -rw-r--r--	root/root	usr/include/ada/url_pattern_helpers.h
 -rw-r--r--	root/root	usr/include/ada/url_pattern_init.h
+-rw-r--r--	root/root	usr/include/ada/url_pattern_list-inl.h
+-rw-r--r--	root/root	usr/include/ada/url_pattern_list.h
 -rw-r--r--	root/root	usr/include/ada/url_pattern_regex.h
 -rw-r--r--	root/root	usr/include/ada/url_search_params-inl.h
 -rw-r--r--	root/root	usr/include/ada/url_search_params.h
