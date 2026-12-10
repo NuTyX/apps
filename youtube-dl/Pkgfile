@@ -6,7 +6,7 @@ contributors="Fanch,Greg,Rems,Fabienwang,Spiky"
 
 name=youtube-dl
 version=2021.12.17
-release=6
+release=7
 
 makedepends=(python ffmpeg)
 
