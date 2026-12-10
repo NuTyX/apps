@@ -7,7 +7,7 @@ contributors="Tnut"
 makedepends=(autoconf automake m4 sed grep)
 
 name=dropbear
-version=2026.94
+version=2026.95
 
 source=(https://github.com/mkj/dropbear/archive/DROPBEAR_${version}.tar.gz)
 prepare() {
