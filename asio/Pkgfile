@@ -7,8 +7,8 @@ contributors="Greg,Tnut"
 makedepends=(boost automake autoconf)
 
 name=asio
-version=1.38.2
-_version=1.38.2
+version=1.39.0
+_version=1.39.0
 
 #PKGMK_IGNORE_UNPACK="yes"
 
