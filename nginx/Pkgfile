@@ -10,7 +10,7 @@ makedepends=(openssl pcre2)
 PKGMK_GROUPS=(man)
 
 name=nginx
-version=1.30.7
+version=1.30.9
 
 scripts_version=20260315
 
