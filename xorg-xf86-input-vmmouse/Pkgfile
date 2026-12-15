@@ -1,8 +1,7 @@
 description="Xorg VMWare mouse input driver."
-packager="Spiky <spiky@nutyx.org>"
+packager="spiky <spiky@nutyx.org>"
 name=xorg-xf86-input-vmmouse
-version=13.2.0
-release=2
+version=13.2.1
 
 _name=${name/xorg-/}
 makedepends=(xorg-server)
