@@ -1,14 +1,13 @@
 description="An efficient cross platform serialization library for C++, with support for Java, C-sharp and Go"
 url="https://google.github.io/flatbuffers/"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre,Rems,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Rems,Tnut"
 
 makedepends=(cmake)
 
 name=flatbuffers
-version=25.12.19
-release=1
+version=26.12.11
 
 PKGMK_KEEP_SOURCES="no"
 
