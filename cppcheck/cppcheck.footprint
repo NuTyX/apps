@@ -94,8 +94,11 @@ drwxr-xr-x	root/root	usr/share/cppcheck/platforms/
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/aix_ppc64.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/arm32-wchar_t2.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/arm32-wchar_t4.xml
+-rw-r--r--	root/root	usr/share/cppcheck/platforms/arm64-linux.xml
+-rw-r--r--	root/root	usr/share/cppcheck/platforms/arm64-macos.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/arm64-wchar_t2.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/arm64-wchar_t4.xml
+-rw-r--r--	root/root	usr/share/cppcheck/platforms/arm64-windows.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/avr8.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/cray_sv1.xml
 -rw-r--r--	root/root	usr/share/cppcheck/platforms/elbrus-e1cp.xml
