@@ -1,11 +1,11 @@
 description="The zoneinfo database or IANA Time Zone"
 url="https://www.iana.org/time-zones"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Minzords,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Minzords,Spiky"
 
 name=tzdata
-version=2026a
+version=2026f
 
 set=(core)
 
