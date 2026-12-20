@@ -1,74 +1,72 @@
-#include <libintl.h>
+#include <glib-2.0/gio/gio.h>
 #include <stdio.h>
-#include <stdlib.h>
 #include <string.h>
-#include <glib.h>
-#include <gtk/gtk.h>
 
-#define CUN_UPDATES_ICON  "/usr/share/pixmaps/cards-upgrade-notifier-updates.png"
+#define CUN_UPDATES_ICON \
+    "/usr/share/pixmaps/cards-upgrade-notifier-updates.png"
 
-struct cards_update_notifier {
-    GtkStatusIcon *tray_icon;
-    GdkPixbuf *updates_pixbuf;
-    GtkWidget *menu;
-};
-static struct cards_update_notifier *cun = NULL;
-
-static void set_working(void)
+static int notify_ready(void)
 {
-    gtk_status_icon_set_from_pixbuf(cun->tray_icon, cun->updates_pixbuf);
-    gtk_status_icon_set_visible(cun->tray_icon, TRUE);
-    while (gtk_events_pending())
-        gtk_main_iteration();
+    GError *error = NULL;
+    GDBusConnection *connection;
+    GVariant *result;
+    GVariantBuilder hints;
+
+    connection = g_bus_get_sync(G_BUS_TYPE_SESSION, NULL, &error);
+
+    if (!connection) {
+        fprintf(stderr, "Cannot connect to session bus: %s\n",
+                error->message);
+        g_error_free(error);
+        return 1;
+    }
+
+    g_variant_builder_init(&hints, G_VARIANT_TYPE("a{sv}"));
+
+    result = g_dbus_connection_call_sync(
+        connection,
+        "org.freedesktop.Notifications",
+        "/org/freedesktop/Notifications",
+        "org.freedesktop.Notifications",
+        "Notify",
+        g_variant_new("(susss@as@a{sv}i)",
+            "NuTyX",
+            0u,
+            CUN_UPDATES_ICON,
+            "NuTyX upgrades are ready",
+            "Package upgrades have been downloaded successfully. "
+            "They will be installed during the next shutdown.",
+            g_variant_new_strv(NULL, 0),
+            g_variant_builder_end(&hints),
+            10000
+        ),
+        G_VARIANT_TYPE("(u)"),
+        G_DBUS_CALL_FLAGS_NONE,
+        -1,
+        NULL,
+        &error
+    );
+
+    if (!result) {
+        fprintf(stderr, "Notification failed: %s\n",
+                error->message);
+        g_error_free(error);
+        g_object_unref(connection);
+        return 1;
+    }
+
+    g_variant_unref(result);
+    g_object_unref(connection);
+
+    return 0;
 }
 
-static void set_hidden(void)
-{
-    gtk_status_icon_set_visible(cun->tray_icon, FALSE);
-}
-
-int tray_destroy(struct cards_update_notifier *cun)
-{
-    if (cun->updates_pixbuf)
-        g_object_unref(G_OBJECT(cun->updates_pixbuf));
-
-    g_object_unref(G_OBJECT(cun->tray_icon));
-}
-
-
-void tray_menu(GtkStatusIcon *status_icon, guint button, guint activate_time, gpointer data)
-{
-	gtk_main_quit();
-}
-
-void menuitem_hide_callback(GObject *g, void *data)
-{
-    set_hidden();
-}
 int main(int argc, char *argv[])
 {
-	gtk_init(&argc, &argv);
-	cun = malloc(sizeof *cun);
-	cun->updates_pixbuf = gdk_pixbuf_new_from_file(CUN_UPDATES_ICON, NULL);
-	cun->tray_icon = gtk_status_icon_new();
+    if (argc != 2 || strcmp(argv[1], "ready") != 0) {
+        fprintf(stderr, "Usage: %s ready\n", argv[0]);
+        return 1;
+    }
 
-	g_signal_connect(G_OBJECT(cun->tray_icon), "popup-menu", G_CALLBACK(tray_menu), NULL);
-
-	set_working();
-
-	cun->menu = gtk_menu_new();
-	GtkWidget *hide_menuitem = gtk_menu_item_new_with_label("Hide");
-	gtk_menu_shell_append(GTK_MENU_SHELL(cun->menu), hide_menuitem);
-	g_signal_connect(G_OBJECT(hide_menuitem), "activate", G_CALLBACK(menuitem_hide_callback), NULL);
-	gtk_widget_show_all(cun->menu);
-	gtk_status_icon_set_tooltip_text(cun->tray_icon,"No upgrade available");
-	if ( argv[1] != NULL ) {
-		gtk_status_icon_set_tooltip_text(cun->tray_icon,"Updates are available");
-		gtk_status_icon_set_from_pixbuf(cun->tray_icon, cun->updates_pixbuf);
-    	gtk_status_icon_set_visible(cun->tray_icon, TRUE);
-	}
-	gtk_main();
-	tray_destroy(cun);
-	free(cun);
-	return 0;
+    return notify_ready();
 }

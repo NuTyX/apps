@@ -26,13 +26,15 @@ check_conf_exist()
 generate_conf()
 {
 	mkdir -p ${UPGRADE_HOME}/${UPGRADE_USER}/pkg/depot
-	echo "
-	
-url https://download.nutyx.org
-
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/ncbu
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/kde
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/apps" > \
+	echo "url https://download.nutyx.org
+collection ncbu
+collection kde
+collection gnome
+collection cosmic
+collection xfce
+collection apps
+collection kernels
+depot ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}" > \
 ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_CARDS_CONF}
 	chown -R ${UPGRADE_USER}:${UPGRADE_USER} ${UPGRADE_HOME}/${UPGRADE_USER}
 }
@@ -45,8 +47,6 @@ download_only()
 }
 download_ready()
 {
-	PID="$(pidof which cards-upgrade-notifier)"
-	[ -z $PID ] || kill $PID
 	echo "UPGRADE_USER=$USER" > ${UPGRADE_READY}
 	$(which cards-upgrade-notifier) ready
 	return 0
@@ -66,7 +66,7 @@ main()
 		exit 0
 	else
 		check_conf_exist || generate_conf
-		download_only
+		download_only || exit 1
 		[ $(cards upgrade -c --conf=${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_CARDS_CONF}) == "yes" ] && \
 		download_ready
 		exit 0

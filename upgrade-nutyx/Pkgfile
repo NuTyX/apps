@@ -5,12 +5,11 @@ packager="tnut <tnut@nutyx.org>"
 contributors="Spiky"
 
 name=upgrade-nutyx
-version=20261209
-release=1
+version=20261220
 
 _notifier="cards-upgrade-notifier"
 
-makedepends=(gtk3)
+makedepends=(glib)
 run=(fcron)
 
 PKGMK_KEEP_SOURCES="no"
@@ -22,7 +21,7 @@ build() {
 
 # cd $version/src
 cc ${_notifier}.c \
-$(pkg-config --cflags --libs gtk+-3.0) -o ${_notifier}
+$(pkg-config --cflags --libs gio-2.0) -o ${_notifier}
 
 mkdir -p $PKG/usr/{bin,share/pixmaps}
 install -m755 $name.in $PKG/usr/bin/$name
