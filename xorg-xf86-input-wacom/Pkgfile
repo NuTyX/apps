@@ -8,6 +8,8 @@ contributors="Spiky"
 
 name=xorg-xf86-input-wacom
 version=1.2.4
+release=2
+PKGMK_GROUPS=(man devel)
 
 _name=${name/xorg-/}
 makedepends=(xorg-libxi xorg-libxinerama xorg-libxrandr xorg-server)
