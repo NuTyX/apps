@@ -3,7 +3,7 @@ packager="tnut <tnut@nutyx.org>"
 
 name=xorg-xf86-video-intel
 version=20210222
-release=2
+release=3
 
 _name=${name/xorg-/}
 makedepends=(xcb-util xorg-libxscrnsaver xorg-libxtst xorg-libxrandr xorg-libxinerama
