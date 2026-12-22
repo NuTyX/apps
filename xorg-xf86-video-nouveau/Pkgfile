@@ -1,8 +1,9 @@
 description="Open Source 2D acceleration driver for nVidia cards."
-packager="spiky <spiky@nutyx.org>"
+packager="tnut <tnut@nutyx.org>"
 
 name=xorg-xf86-video-nouveau
 version=1.0.18
+release=2
 
 _name=${name/xorg-/}
 makedepends=(mesa xorg-server)
