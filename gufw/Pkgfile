@@ -3,15 +3,15 @@ url='https://gufw.org/'
 
 license="GPL-3.0"
 
-contributors="Fanch,Spiky"
+contributors="Fanch,Spiky,Levente Polyak"
 packager="tnut <tnut@nutyx.org>"
 
-makedepends=(python-setuptools intltool)
-run=(gtk3 polkit
+makedepends=(python-setuptools intltool sed)
+run=(gtk3 polkit python-gobject ufw webkit2gtk-4 
      desktop-file-utils gtk-update-icon-cache python-distutils-extra)
 
 name=gufw
-version=26.06
+version=26.04
 release=1
 
 source=(https://github.com/costales/gufw/archive/${version}/${name}-${version}.tar.gz)
@@ -19,8 +19,17 @@ source=(https://github.com/costales/gufw/archive/${version}/${name}-${version}.t
 build() {
 
 cd $name-$version
+
+sed -i "s@/usr/sbin/ufw@/usr/bin/ufw@" \
+        gufw/gufw/model/ufw_backend.py
+
+pythonversion="$(python -c 'import sys; print(f"{sys.version_info.major}.{sys.version_info.minor}")')"
+
+sed -i "s|/usr/share/gufw/gufw/gufw.py \$1|/usr/lib/python$pythonversion/site-packages/gufw/gufw.py \"\$@\"|" \
+        bin/gufw-pkexec
+
 python setup.py build
-python setup.py install --root=$PKG
+python setup.py install --prefix=/usr --root=$PKG -O1
 
 install -Dm644 COPYING.GPL3 $PKG/usr/share/licenses/$name/COPYING
 }
